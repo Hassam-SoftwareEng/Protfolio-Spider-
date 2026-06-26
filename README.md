@@ -11,7 +11,8 @@
 - **🧊 3D Graphics**: Immersive 3D experiences integrated seamlessly using **Three.js**.
 - **✨ Fluid Animations**: Complex, high-performance scroll and layout animations driven by **GSAP**.
 - **⚡ Lightning Fast**: Built on top of **Vite** for incredibly fast hot module replacement (HMR) and optimized builds.
-- **💅 Styled with Utility**: Beautifully crafted and responsive layouts using **Tailwind CSS**.
+- **📱 Fully Responsive**: Carefully crafted with a mobile-first approach, ensuring a flawless experience on all screen sizes.
+- **💅 Styled with Utility**: Beautifully crafted layouts using **Tailwind CSS**.
 
 ## 🛠️ Tech Stack
 
